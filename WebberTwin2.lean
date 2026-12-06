@@ -1,1 +1,5 @@
-import WebberTwin2.Basic
+module
+
+public import WebberTwin2.Section1
+public import WebberTwin2.Section2
+public import WebberTwin2.AxiomAudit
